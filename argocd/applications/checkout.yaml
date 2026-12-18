@@ -15,4 +15,4 @@ spec:
   syncPolicy:
     automated:
       prune: true
-      selfHeal: true
+      selfHeal: false # désactivé le temps de l'exercice
