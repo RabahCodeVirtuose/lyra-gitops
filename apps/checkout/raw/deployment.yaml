@@ -5,7 +5,7 @@ metadata:
   labels:
     app: checkout
 spec:
-  replicas: 2
+  replicas: 6 # décision TP2 : adoption du pic de charge
   selector:
     matchLabels:
       app: checkout
