@@ -11,6 +11,3 @@ spec:
   sourceRef:
     kind: GitRepository
     name: lyra-gitops
-images:
-- name: nginxdemos/hello
-  newTag: v9-ne-existe-pas # faute de frappe introduite volontairement
